@@ -1,5 +1,11 @@
 [
  {
+  "id": "yENPyLB7jJY",
+  "title": "Philosophy's Most Unanswerable Question",
+  "url": "https://www.youtube.com/watch?v=yENPyLB7jJY",
+  "thumb": "https://i.ytimg.com/vi/yENPyLB7jJY/hqdefault.jpg"
+ },
+ {
   "id": "_X3wXCc2HLM",
   "title": "Is guilt underrated?",
   "url": "https://www.youtube.com/watch?v=_X3wXCc2HLM",
@@ -10,11 +16,5 @@
   "title": "Bad philosophical takes",
   "url": "https://www.youtube.com/watch?v=t0_p4F2WxHk",
   "thumb": "https://i.ytimg.com/vi/t0_p4F2WxHk/hqdefault.jpg"
- },
- {
-  "id": "gw-OIx9ZWyo",
-  "title": "Can an AI companion do philosophy?",
-  "url": "https://www.youtube.com/watch?v=gw-OIx9ZWyo",
-  "thumb": "https://i.ytimg.com/vi/gw-OIx9ZWyo/hqdefault.jpg"
  }
 ]
